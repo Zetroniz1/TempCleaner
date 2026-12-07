@@ -1,0 +1,16 @@
+﻿  main.cpp
+C:\Users\Zetronizz\source\repos\TempCleaner\TempCleaner\main.cpp(1,9): warning C4005: UNICODE: изменение макроопределения
+      C:\Users\Zetronizz\source\repos\TempCleaner\TempCleaner\main.cpp(1,9):
+      "UNICODE" ранее объявлен в командной строке
+  
+C:\Users\Zetronizz\source\repos\TempCleaner\TempCleaner\main.cpp(2,9): warning C4005: _UNICODE: изменение макроопределения
+      C:\Users\Zetronizz\source\repos\TempCleaner\TempCleaner\main.cpp(2,9):
+      "_UNICODE" ранее объявлен в командной строке
+  
+main.obj : warning LNK4229: встретилась недопустимая директива "/MANIFESTUAC:level='requireAdministrator' uiAccess='false'"; не учитывается
+  Создание кода
+  10 of 238 functions ( 4.2%) were compiled, the rest were copied from previous compilation.
+    0 functions were new in current compilation
+    8 functions had inline decision re-evaluated but remain unchanged
+  Создание кода завершено
+  TempCleaner.vcxproj -> C:\Users\Zetronizz\source\repos\TempCleaner\x64\Release\TempCleaner.exe

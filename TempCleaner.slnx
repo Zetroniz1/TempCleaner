@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="TempCleaner/TempCleaner.vcxproj" Id="3f888e7b-738a-4482-8a39-3a913faf78dc" />
+</Solution>
